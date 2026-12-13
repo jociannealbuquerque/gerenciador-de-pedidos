@@ -31,6 +31,10 @@ Distribuidoras e depósitos que vendem por entrega — como água mineral em gal
 
 Projeto em desenvolvimento. Este repositório reúne a documentação inicial do produto; o código-fonte e dados reais de clientes não são publicados aqui.
 
+## Créditos
+
+Desenvolvido por JB Developer (Jocianne Albuquerque Santos), Teresina, PI.
+
 ---
 
 > *"E tudo quanto fizerdes, fazei-o de todo o coração, como ao Senhor, e não aos homens."*
